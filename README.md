@@ -57,7 +57,7 @@ flowchart TD
     N --> P
     O --> P
 ```
-![Experimental Framework and Ensemble Architecture](Model_Training/ensemble_architecture.webp)
+![Experimental Framework and Ensemble Architecture](Model_Training/ensemble_architecture.png)
 
 ### 1. Large-scale data cleaning and storage optimization
 
