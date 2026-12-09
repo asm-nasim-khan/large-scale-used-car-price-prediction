@@ -1,0 +1,9 @@
+Removed Feature,Reason
+power,Replaced by numerical power features
+torque,Replaced by numerical torque features
+description,Replaced by description statistics
+major_options,Replaced by option count and missing indicator
+listed_date,Replaced by temporal features
+sp_name,Dealer information represented by sp_id
+trim_name,Trim information represented by trimId
+exterior_color,Standardized listing_color retained

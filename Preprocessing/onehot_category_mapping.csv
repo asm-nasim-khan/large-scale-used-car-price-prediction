@@ -1,0 +1,204 @@
+Original Feature,Encoded Feature,Category,Training Count
+body_type,body_type_category_0,Convertible,20866
+body_type,body_type_category_1,Coupe,57264
+body_type,body_type_category_2,Hatchback,70637
+body_type,body_type_category_3,Minivan,64025
+body_type,body_type_category_4,Pickup Truck,379366
+body_type,body_type_category_5,SUV / Crossover,1133072
+body_type,body_type_category_6,Sedan,593717
+body_type,body_type_category_7,Van,37723
+body_type,body_type_category_8,Wagon,32468
+body_type,body_type_missing,__MISSING__,10860
+body_type,body_type_other,Rare or unseen categories,0
+engine_cylinders,engine_cylinders_category_0,H4,52759
+engine_cylinders,engine_cylinders_category_1,H6,3714
+engine_cylinders,engine_cylinders_category_2,I2,717
+engine_cylinders,engine_cylinders_category_3,I3,43331
+engine_cylinders,engine_cylinders_category_4,I4,1134658
+engine_cylinders,engine_cylinders_category_5,I4 Diesel,5772
+engine_cylinders,engine_cylinders_category_6,I4 Flex Fuel Vehicle,7398
+engine_cylinders,engine_cylinders_category_7,I4 Hybrid,58195
+engine_cylinders,engine_cylinders_category_8,I5,4236
+engine_cylinders,engine_cylinders_category_9,I6,22713
+engine_cylinders,engine_cylinders_category_10,I6 Diesel,18692
+engine_cylinders,engine_cylinders_category_11,V10,1032
+engine_cylinders,engine_cylinders_category_12,V12,1064
+engine_cylinders,engine_cylinders_category_13,V6,590198
+engine_cylinders,engine_cylinders_category_14,V6 Biodiesel,2884
+engine_cylinders,engine_cylinders_category_15,V6 Diesel,5350
+engine_cylinders,engine_cylinders_category_16,V6 Flex Fuel Vehicle,54666
+engine_cylinders,engine_cylinders_category_17,V6 Hybrid,2432
+engine_cylinders,engine_cylinders_category_18,V8,223703
+engine_cylinders,engine_cylinders_category_19,V8 Biodiesel,17691
+engine_cylinders,engine_cylinders_category_20,V8 Diesel,5027
+engine_cylinders,engine_cylinders_category_21,V8 Flex Fuel Vehicle,62551
+engine_cylinders,engine_cylinders_category_22,V8 Hybrid,101
+engine_cylinders,engine_cylinders_category_23,W12,399
+engine_cylinders,engine_cylinders_missing,__MISSING__,80269
+engine_cylinders,engine_cylinders_other,Rare or unseen categories,446
+franchise_make,franchise_make_category_0,Acura,21080
+franchise_make,franchise_make_category_1,Alfa Romeo,1193
+franchise_make,franchise_make_category_2,Aston Martin,392
+franchise_make,franchise_make_category_3,Audi,21467
+franchise_make,franchise_make_category_4,BMW,36426
+franchise_make,franchise_make_category_5,Bentley,440
+franchise_make,franchise_make_category_6,Buick,59503
+franchise_make,franchise_make_category_7,Cadillac,28040
+franchise_make,franchise_make_category_8,Chevrolet,270635
+franchise_make,franchise_make_category_9,Chrysler,15654
+franchise_make,franchise_make_category_10,Dodge,39405
+franchise_make,franchise_make_category_11,FIAT,3315
+franchise_make,franchise_make_category_12,Ferrari,365
+franchise_make,franchise_make_category_13,Ford,316411
+franchise_make,franchise_make_category_14,GMC,48436
+franchise_make,franchise_make_category_15,Genesis,907
+franchise_make,franchise_make_category_16,Honda,147489
+franchise_make,franchise_make_category_17,Hyundai,85739
+franchise_make,franchise_make_category_18,INFINITI,14947
+franchise_make,franchise_make_category_19,Jaguar,3975
+franchise_make,franchise_make_category_20,Jeep,141888
+franchise_make,franchise_make_category_21,Kia,74242
+franchise_make,franchise_make_category_22,Lamborghini,123
+franchise_make,franchise_make_category_23,Land Rover,10175
+franchise_make,franchise_make_category_24,Lexus,22970
+franchise_make,franchise_make_category_25,Lincoln,20450
+franchise_make,franchise_make_category_26,Lotus,349
+franchise_make,franchise_make_category_27,MINI,4416
+franchise_make,franchise_make_category_28,Maserati,2064
+franchise_make,franchise_make_category_29,Mazda,36681
+franchise_make,franchise_make_category_30,McLaren,250
+franchise_make,franchise_make_category_31,Mercedes-Benz,36739
+franchise_make,franchise_make_category_32,Mitsubishi,15983
+franchise_make,franchise_make_category_33,Nissan,122056
+franchise_make,franchise_make_category_34,Porsche,8717
+franchise_make,franchise_make_category_35,RAM,61568
+franchise_make,franchise_make_category_36,Rolls-Royce,395
+franchise_make,franchise_make_category_37,Scion,3177
+franchise_make,franchise_make_category_38,Subaru,48771
+franchise_make,franchise_make_category_39,Toyota,149509
+franchise_make,franchise_make_category_40,Volkswagen,49839
+franchise_make,franchise_make_category_41,Volvo,15521
+franchise_make,franchise_make_missing,__MISSING__,458141
+franchise_make,franchise_make_other,Rare or unseen categories,155
+fuel_type,fuel_type_category_0,Biodiesel,20651
+fuel_type,fuel_type_category_1,Compressed Natural Gas,107
+fuel_type,fuel_type_category_2,Diesel,35553
+fuel_type,fuel_type_category_3,Electric,13087
+fuel_type,fuel_type_category_4,Flex Fuel Vehicle,124689
+fuel_type,fuel_type_category_5,Gasoline,2079063
+fuel_type,fuel_type_category_6,Hybrid,60813
+fuel_type,fuel_type_missing,__MISSING__,66029
+fuel_type,fuel_type_other,Rare or unseen categories,6
+listing_color,listing_color_category_0,BLACK,470624
+listing_color,listing_color_category_1,BLUE,199602
+listing_color,listing_color_category_2,BROWN,18121
+listing_color,listing_color_category_3,GOLD,8181
+listing_color,listing_color_category_4,GRAY,302153
+listing_color,listing_color_category_5,GREEN,19220
+listing_color,listing_color_category_6,ORANGE,9308
+listing_color,listing_color_category_7,PINK,115
+listing_color,listing_color_category_8,PURPLE,1145
+listing_color,listing_color_category_9,RED,202775
+listing_color,listing_color_category_10,SILVER,307762
+listing_color,listing_color_category_11,TEAL,4340
+listing_color,listing_color_category_12,UNKNOWN,319659
+listing_color,listing_color_category_13,WHITE,533029
+listing_color,listing_color_category_14,YELLOW,3964
+listing_color,listing_color_missing,__MISSING__,0
+listing_color,listing_color_other,Rare or unseen categories,0
+make_name,make_name_category_0,Acura,24542
+make_name,make_name_category_1,Alfa Romeo,3531
+make_name,make_name_category_2,Aston Martin,482
+make_name,make_name_category_3,Audi,28979
+make_name,make_name_category_4,BMW,49734
+make_name,make_name_category_5,Bentley,795
+make_name,make_name_category_6,Buick,51733
+make_name,make_name_category_7,Cadillac,37627
+make_name,make_name_category_8,Chevrolet,300921
+make_name,make_name_category_9,Chrysler,29154
+make_name,make_name_category_10,Dodge,73104
+make_name,make_name_category_11,FIAT,2351
+make_name,make_name_category_12,Ferrari,857
+make_name,make_name_category_13,Ford,381227
+make_name,make_name_category_14,GMC,79277
+make_name,make_name_category_15,Genesis,3005
+make_name,make_name_category_16,Honda,171627
+make_name,make_name_category_17,Hummer,678
+make_name,make_name_category_18,Hyundai,108875
+make_name,make_name_category_19,INFINITI,22644
+make_name,make_name_category_20,Jaguar,6884
+make_name,make_name_category_21,Jeep,134896
+make_name,make_name_category_22,Kia,89995
+make_name,make_name_category_23,Lamborghini,272
+make_name,make_name_category_24,Land Rover,12036
+make_name,make_name_category_25,Lexus,32564
+make_name,make_name_category_26,Lincoln,26249
+make_name,make_name_category_27,MINI,7240
+make_name,make_name_category_28,Maserati,2693
+make_name,make_name_category_29,Mazda,43182
+make_name,make_name_category_30,McLaren,264
+make_name,make_name_category_31,Mercedes-Benz,53425
+make_name,make_name_category_32,Mercury,1259
+make_name,make_name_category_33,Mitsubishi,16398
+make_name,make_name_category_34,Nissan,174459
+make_name,make_name_category_35,Oldsmobile,260
+make_name,make_name_category_36,Plymouth,147
+make_name,make_name_category_37,Pontiac,2218
+make_name,make_name_category_38,Porsche,10362
+make_name,make_name_category_39,RAM,81954
+make_name,make_name_category_40,Rolls-Royce,366
+make_name,make_name_category_41,Saab,276
+make_name,make_name_category_42,Saturn,1127
+make_name,make_name_category_43,Scion,1811
+make_name,make_name_category_44,Subaru,55791
+make_name,make_name_category_45,Suzuki,394
+make_name,make_name_category_46,Tesla,1655
+make_name,make_name_category_47,Toyota,191455
+make_name,make_name_category_48,Volkswagen,60862
+make_name,make_name_category_49,Volvo,17414
+make_name,make_name_category_50,smart,417
+make_name,make_name_missing,__MISSING__,0
+make_name,make_name_other,Rare or unseen categories,530
+transmission_display,transmission_display_category_0,1-Speed Automatic,6599
+transmission_display,transmission_display_category_1,1-Speed CVT,370
+transmission_display,transmission_display_category_2,1-Speed Dual Clutch,222
+transmission_display,transmission_display_category_3,10-Speed Automatic,392
+transmission_display,transmission_display_category_4,2-Speed Automatic,314
+transmission_display,transmission_display_category_5,3-Speed Automatic,409
+transmission_display,transmission_display_category_6,3-Speed Manual,111
+transmission_display,transmission_display_category_7,4-Speed Automatic,29514
+transmission_display,transmission_display_category_8,4-Speed Automatic Overdrive,6399
+transmission_display,transmission_display_category_9,4-Speed Manual,433
+transmission_display,transmission_display_category_10,5-Speed Automatic,32466
+transmission_display,transmission_display_category_11,5-Speed Automatic Overdrive,9584
+transmission_display,transmission_display_category_12,5-Speed Manual,6315
+transmission_display,transmission_display_category_13,5-Speed Manual Overdrive,550
+transmission_display,transmission_display_category_14,6-Speed Automatic,340557
+transmission_display,transmission_display_category_15,6-Speed Automatic Overdrive,70263
+transmission_display,transmission_display_category_16,6-Speed CVT,438
+transmission_display,transmission_display_category_17,6-Speed Dual Clutch,4963
+transmission_display,transmission_display_category_18,6-Speed Manual,17010
+transmission_display,transmission_display_category_19,6-Speed Manual Overdrive,565
+transmission_display,transmission_display_category_20,7-Speed Automatic,35481
+transmission_display,transmission_display_category_21,7-Speed Automatic Overdrive,1650
+transmission_display,transmission_display_category_22,7-Speed CVT,1489
+transmission_display,transmission_display_category_23,7-Speed Dual Clutch,1388
+transmission_display,transmission_display_category_24,7-Speed Manual,366
+transmission_display,transmission_display_category_25,8-Speed Automatic,267109
+transmission_display,transmission_display_category_26,8-Speed Automatic Overdrive,9832
+transmission_display,transmission_display_category_27,8-Speed CVT,141
+transmission_display,transmission_display_category_28,8-Speed Dual Clutch,2274
+transmission_display,transmission_display_category_29,9-Speed Automatic,117355
+transmission_display,transmission_display_category_30,9-Speed Automatic Overdrive,3332
+transmission_display,transmission_display_category_31,Automatic,1003478
+transmission_display,transmission_display_category_32,Continuously Variable Transmission,363669
+transmission_display,transmission_display_category_33,Manual,13491
+transmission_display,transmission_display_missing,__MISSING__,51406
+transmission_display,transmission_display_other,Rare or unseen categories,63
+wheel_system,wheel_system_category_0,4WD,467346
+wheel_system,wheel_system_category_1,4X2,96498
+wheel_system,wheel_system_category_2,AWD,556352
+wheel_system,wheel_system_category_3,FWD,1009432
+wheel_system,wheel_system_category_4,RWD,152696
+wheel_system,wheel_system_missing,__MISSING__,117674
+wheel_system,wheel_system_other,Rare or unseen categories,0

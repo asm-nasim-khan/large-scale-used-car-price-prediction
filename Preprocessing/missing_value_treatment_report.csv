@@ -1,0 +1,55 @@
+Feature,Method,Fill Value,Train Missing Before,Train Missing After,Test Missing Before,Test Missing After
+back_legroom,Training median,38.20000076293945,194443,0,48281,0
+body_type,Missing category,__MISSING__,10860,0,2682,0
+city,Missing category,__MISSING__,0,0,0,0
+city_fuel_economy,Training median,21.0,392913,0,98364,0
+daysonmarket,Training median,35.0,0,0,0,0
+dealer_zip,Missing category,__MISSING__,0,0,0,0
+description,Deferred,,62397,62397,15503,15503
+engine_cylinders,Missing category,__MISSING__,80269,0,20311,0
+engine_displacement,Training median,2500.0,138202,0,34181,0
+exterior_color,Missing category,__MISSING__,39883,0,10072,0
+fleet,Unknown indicator,-1,1141573,0,285006,0
+frame_damaged,Unknown indicator,-1,1141573,0,285006,0
+franchise_dealer,Unknown indicator,-1,0,0,0,0
+franchise_make,Missing category,__MISSING__,458141,0,114476,0
+front_legroom,Training median,42.0,140738,0,34726,0
+fuel_tank_volume,Training median,17.700000762939453,128896,0,31778,0
+fuel_type,Missing category,__MISSING__,66029,0,16695,0
+has_accidents,Unknown indicator,-1,1141573,0,285006,0
+height,Training median,66.0999984741211,128142,0,31592,0
+highway_fuel_economy,Training median,29.0,392913,0,98364,0
+horsepower,Training median,244.0,138202,0,34181,0
+interior_color,Missing category,__MISSING__,307645,0,76334,0
+isCab,Unknown indicator,-1,1141573,0,285006,0
+is_new,Unknown indicator,-1,0,0,0,0
+latitude,Training median,37.83359909057617,0,0,0,0
+length,Training median,189.89999389648438,128135,0,31588,0
+listed_date,Deferred,,0,0,0,0
+listing_color,Missing category,__MISSING__,0,0,0,0
+longitude,Training median,-87.24949645996094,0,0,0,0
+major_options,Deferred,,160297,160297,39749,39749
+make_name,Missing category,__MISSING__,0,0,0,0
+maximum_seating,Training median,5.0,128169,0,31598,0
+mileage,Training median,8267.0,115617,0,28784,0
+model_name,Missing category,__MISSING__,0,0,0,0
+owner_count,Training median,1.0,1213704,0,303291,0
+power,Deferred,,385156,385156,96266,96266
+price,Target unchanged,,0,0,0,0
+salvage,Unknown indicator,-1,1141573,0,285006,0
+seller_rating,Training median,4.340425491333008,32758,0,8114,0
+sp_id,Missing category,__MISSING__,85,0,11,0
+sp_name,Missing category,__MISSING__,0,0,0,0
+theft_title,Unknown indicator,-1,1141573,0,285006,0
+torque,Deferred,,414290,414290,103498,103498
+transmission_display,Missing category,__MISSING__,51406,0,12778,0
+trimId,Missing category,__MISSING__,92944,0,22881,0
+trim_name,Missing category,__MISSING__,93315,0,22977,0
+wheel_system,Missing category,__MISSING__,117674,0,29056,0
+wheelbase,Training median,111.19999694824219,128113,0,31586,0
+width,Training median,77.30000305175781,128156,0,31591,0
+year,Training median,2020.0,0,0,0,0
+power_value,Training median,250.0,385156,0,96266,0
+power_rpm,Training median,6000.0,385157,0,96266,0
+torque_value,Training median,258.0,414290,0,103498,0
+torque_rpm,Training median,4000.0,414291,0,103498,0

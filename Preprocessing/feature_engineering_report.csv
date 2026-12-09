@@ -1,0 +1,15 @@
+Engineered Feature,Description
+listing_year,Year extracted from listing date
+listing_month,Month extracted from listing date
+listing_dayofweek,Day of week extracted from listing date
+listing_date_missing,Missing or invalid date indicator
+vehicle_age,Listing year minus manufacturing year
+description_missing,Missing description indicator
+description_length,Number of characters in description
+description_word_count,Number of words in description
+major_options_missing,Missing options indicator
+major_options_count,Number of listed vehicle options
+average_fuel_economy,Mean of city and highway fuel economy
+mileage_per_year,"Mileage divided by vehicle age, minimum divisor 1"
+power_missing,Missing original power indicator
+torque_missing,Missing original torque indicator

@@ -1,0 +1,20 @@
+Metric,Value
+Training Records,2399998.0
+Testing Records,599999.0
+Total Records,2999997.0
+Original Predictors,257.0
+Selected Principal Components,178.0
+Components Removed,79.0
+Final Columns Including Target,179.0
+Variance Threshold (%),95.0
+Actual Retained Variance (%),95.02411228286576
+Lost Variance (%),4.975887717134242
+Dimensionality Reduction (%),30.739299610894943
+First Component Explained Variance (%),4.844842448451163
+First Five Components Explained Variance (%),14.30364963182338
+First Ten Components Explained Variance (%),20.194321308898353
+Missing Values,0.0
+Original Dataset Size (MB),165.79
+PCA Dataset Size (MB),3017.27
+Storage Reduction (%),-1719.9828
+Execution Time (Minutes),26.15

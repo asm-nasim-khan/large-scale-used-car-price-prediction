@@ -1,0 +1,6 @@
+Feature 1,Feature 2,Valid Records,Exact Match (%),Feature 1 Predicts Feature 2 (%),Feature 2 Predicts Feature 1 (%),Missing Pattern Agreement (%)
+engine_type,engine_cylinders,2899417,100.0,100.0,100.0,100.0
+wheel_system,wheel_system_display,2853267,4.23826441759569,100.0,100.0,100.0
+transmission,transmission_display,2935813,0.0,59.17727048691452,100.0,100.0
+sp_id,sp_name,2999901,0.0,99.99996666556663,98.03326843119157,99.99679999680001
+trimId,trim_name,2883697,0.0,99.93768416029839,39.964427608032324,99.98389998389999

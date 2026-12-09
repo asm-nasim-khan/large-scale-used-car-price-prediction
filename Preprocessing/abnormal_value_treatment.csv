@@ -1,0 +1,5 @@
+Treatment,Action,Count,Percentage (%)
+Invalid mileage,Set missing,14,0.0004666666666666666
+Invalid front legroom,Set missing,10,0.0003333333333333333
+Suspicious price,Remove record,3,9.999999999999999e-05
+Invalid or missing target,Remove record,0,0.0

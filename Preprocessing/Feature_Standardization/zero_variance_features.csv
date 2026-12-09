@@ -1,0 +1,12 @@
+Feature,Reason
+listing_date_missing,Zero variance in training dataset
+body_type_other,Zero variance in training dataset
+listing_color_missing,Zero variance in training dataset
+listing_color_other,Zero variance in training dataset
+make_name_missing,Zero variance in training dataset
+wheel_system_other,Zero variance in training dataset
+city_missing,Zero variance in training dataset
+dealer_zip_missing,Zero variance in training dataset
+model_name_missing,Zero variance in training dataset
+franchise_dealer_unknown,Zero variance in training dataset
+is_new_unknown,Zero variance in training dataset

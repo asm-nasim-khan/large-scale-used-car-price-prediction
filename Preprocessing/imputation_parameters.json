@@ -1,0 +1,42 @@
+{
+    "random_state": 42,
+    "test_ratio": 0.2,
+    "numerical_medians": {
+        "back_legroom": 38.20000076293945,
+        "city_fuel_economy": 21.0,
+        "daysonmarket": 35.0,
+        "engine_displacement": 2500.0,
+        "front_legroom": 42.0,
+        "fuel_tank_volume": 17.700000762939453,
+        "height": 66.0999984741211,
+        "highway_fuel_economy": 29.0,
+        "horsepower": 244.0,
+        "latitude": 37.83359909057617,
+        "length": 189.89999389648438,
+        "longitude": -87.24949645996094,
+        "maximum_seating": 5.0,
+        "mileage": 8267.0,
+        "owner_count": 1.0,
+        "seller_rating": 4.340425491333008,
+        "wheelbase": 111.19999694824219,
+        "width": 77.30000305175781,
+        "year": 2020.0,
+        "power_value": 250.0,
+        "power_rpm": 6000.0,
+        "torque_value": 258.0,
+        "torque_rpm": 4000.0
+    },
+    "categorical_fill": "__MISSING__",
+    "boolean_encoding": {
+        "False": 0,
+        "True": 1,
+        "Missing": -1
+    },
+    "deferred_columns": [
+        "description",
+        "major_options",
+        "listed_date",
+        "power",
+        "torque"
+    ]
+}

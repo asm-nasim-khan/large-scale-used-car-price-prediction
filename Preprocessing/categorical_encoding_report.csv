@@ -1,0 +1,23 @@
+Feature,Original Categories,Encoding Method,Generated Features
+body_type,10.0,One-hot encoding,11
+engine_cylinders,40.0,One-hot encoding,26
+franchise_make,49.0,One-hot encoding,44
+fuel_type,9.0,One-hot encoding,9
+listing_color,15.0,One-hot encoding,17
+make_name,95.0,One-hot encoding,53
+transmission_display,45.0,One-hot encoding,36
+wheel_system,6.0,One-hot encoding,7
+city,4676.0,Frequency encoding,2
+dealer_zip,8217.0,Frequency encoding,2
+interior_color,40724.0,Frequency encoding,2
+model_name,1397.0,Frequency encoding,2
+sp_id,29529.0,Frequency encoding,2
+trimId,39724.0,Frequency encoding,2
+fleet,,Boolean state indicators,2
+frame_damaged,,Boolean state indicators,2
+franchise_dealer,,Boolean state indicators,2
+has_accidents,,Boolean state indicators,2
+isCab,,Boolean state indicators,2
+is_new,,Boolean state indicators,2
+salvage,,Boolean state indicators,2
+theft_title,,Boolean state indicators,2

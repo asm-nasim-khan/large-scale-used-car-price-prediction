@@ -1,0 +1,4 @@
+Feature,Action,Reason
+engine_type,Removed,Identical to engine_cylinders
+wheel_system_display,Removed,Equivalent to wheel_system
+transmission,Removed,Information preserved in transmission_display

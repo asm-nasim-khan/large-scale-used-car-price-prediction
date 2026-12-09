@@ -1,0 +1,4 @@
+Ensemble,Reference Model,Reference Dataset,MAE Improvement (%),RMSE Improvement (%),R2 Change (Percentage Points)
+Ensemble_A,LightGBM,Without PCA,-44.848810930376004,-27.551599720846387,-6.935855728622686
+Ensemble_B,LightGBM,Without PCA,-69.43193823192499,-44.701575752836945,-12.101325317162527
+Ensemble_C,LightGBM,Without PCA,-51.79593403243652,-33.902469907078356,-8.772825372185034

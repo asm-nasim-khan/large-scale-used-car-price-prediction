@@ -1,0 +1,15 @@
+Metric,Value
+Training Records,2399998
+Testing Records,599999
+Total Records,2999997
+Original Columns,54
+Removed Raw Features,8
+Engineered Features,14
+One-hot Encoded Features,8
+Frequency Encoded Features,6
+Boolean Features Encoded,8
+Final Columns,269
+Final Predictors,268
+Remaining Missing Values,0
+Target,price
+Execution Time (Minutes),18.09

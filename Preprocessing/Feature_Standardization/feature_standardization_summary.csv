@@ -1,0 +1,15 @@
+Metric,Value
+Training Records,2399998.0
+Testing Records,599999.0
+Total Records,2999997.0
+Original Predictors,268.0
+Log Transformed Features,16.0
+Zero Variance Features Removed,11.0
+Final Predictors,257.0
+Final Columns Including Target,258.0
+Missing Values,0.0
+Training Mean Maximum Absolute Error,3.038009055919158e-08
+Training Std Maximum Absolute Error,5.4677028904492886e-08
+Original Dataset Size (MB),162.44
+Standardized Dataset Size (MB),165.79
+Execution Time (Minutes),12.49
